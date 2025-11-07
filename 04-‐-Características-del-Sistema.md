@@ -36,3 +36,22 @@
 | HU_012 | Como **usuario**, quiero **visualizar tareas en calendario**, para **planificar entregas**. | El sistema muestra calendario mensual/semanal. |
 | HU_013 | Como **gerente**, quiero **generar reportes de progreso**, para **evaluar desempeño**. | Se generan reportes descargables por proyecto. |
 
+## 4.5 Mapa de Trazabilidad HU ↔ RF
+
+| Código HU | Requisito Funcional (RF) Asociado | Descripción del Requisito |
+|----------|-----------------------------------|---------------------------|
+| HU_001 | RF_001 | El sistema permitirá crear proyectos nuevos. |
+| HU_002 | RF_002 | El sistema permitirá editar la información de un proyecto. |
+| HU_003 | RF_003 | El sistema permitirá archivar o cerrar proyectos. |
+| HU_004 | RF_004 | El sistema permitirá crear tareas dentro de un proyecto. |
+| HU_005 | RF_005 | El sistema permitirá asignar responsables a tareas. |
+| HU_006 | RF_006 | El sistema permitirá definir fechas de inicio y entrega. |
+| HU_007 | RF_007 | El sistema permitirá cambiar el estado de una tarea. |
+| HU_008 | RF_008 | El sistema permitirá agregar comentarios a una tarea. |
+| HU_009 | RF_009 | El sistema permitirá adjuntar archivos en una tarea. |
+| HU_010 | RF_010 | El sistema enviará notificaciones por cambios en tareas. |
+| HU_011 | RF_011 | El sistema mostrará las tareas en vista tablero Kanban. |
+| HU_012 | RF_012 | El sistema mostrará las tareas en vista calendario. |
+| HU_013 | RF_013 | El sistema generará reportes de progreso por proyecto. |
+
+
