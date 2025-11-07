@@ -5,7 +5,7 @@
 | Código | Historia de Usuario | Resultado Esperado |
 |--------|---------------------|-------------------|
 | [HU_001](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2FelipeCeron1404/issues/1 )| Como **líder de proyecto**, quiero **crear un nuevo proyecto**, para **iniciar la planificación del trabajo**. | El sistema permite registrar proyectos nuevos con nombre y descripción. |
-| [HU_002](HU_002) | Como **líder de proyecto**, quiero **editar la información de un proyecto**, para **mantener los datos actualizados**. | Se puede modificar nombre, descripción y atributos del proyecto. |
+| [HU_002](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2FelipeCeron1404/issues/2) | Como **líder de proyecto**, quiero **editar la información de un proyecto**, para **mantener los datos actualizados**. | Se puede modificar nombre, descripción y atributos del proyecto. |
 | [HU_003](HU_003) | Como **administrador**, quiero **cerrar o archivar un proyecto**, para **mantener organizada la plataforma**. | Los proyectos finalizados pueden marcarse como archivados. |
 
 
