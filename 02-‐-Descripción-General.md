@@ -27,10 +27,19 @@ Entre las principales funciones que ofrece el sistema se encuentran:
 | Colaborador         | Gestiona y actualiza sus tareas asignadas, registra avances y comenta.      |
 
 ## 2.4 Entorno Operativo
-- Navegadores compatibles: Chrome, Firefox, Edge y Safari.
-- Sistemas operativos: Windows, Linux, macOS y dispositivos móviles.
-- Requiere acceso a Internet para su funcionamiento.
-- La interfaz es responsiva y se adapta a diferentes tamaños de pantalla.
+
+El sistema será ejecutado en entornos web y dispositivos móviles, por lo tanto, requiere compatibilidad con navegadores comunes y sistemas operativos actuales.
+
+| Componente / Entorno | Detalles | Observaciones |
+|----------------------|---------|---------------|
+| **Sistema Operativo (Servidor)** | Linux (Ubuntu Server 20.04 o superior) | Recomendado por estabilidad y soporte para despliegues web. |
+| **Sistema Operativo (Cliente / Usuarios)** | Windows 10/11, macOS, Android, iOS | Acceso mediante navegador web, no requiere instalación local. |
+| **Navegadores Compatibles** | Google Chrome, Mozilla Firefox, Microsoft Edge, Safari | Se garantiza funcionamiento óptimo en versiones actualizadas. |
+| **Base de Datos** | PostgreSQL o MySQL | Permite manejo eficiente de múltiples proyectos y tareas. |
+| **Lenguajes y Frameworks** | Python + Django (Backend), HTML/CSS/JavaScript (Frontend) | Arquitectura web MVC modular y escalable. |
+| **Conectividad** | Requiere conexión a Internet | Para sincronización de datos en tiempo real entre usuarios. |
+| **Dispositivos Soportados** | Computadores de escritorio, portátiles y dispositivos móviles | Interfaz adaptable (diseño responsivo). |
+
 
 ## 2.5 Restricciones de Diseño
 - El acceso al sistema requiere autenticación de usuario.
