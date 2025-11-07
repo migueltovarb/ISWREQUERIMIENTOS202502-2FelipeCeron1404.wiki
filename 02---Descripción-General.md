@@ -3,21 +3,13 @@
 ## 2.1 Perspectiva del Producto
 La **Plataforma de Gestión de Proyectos y Tareas** es una aplicación web diseñada para facilitar la planificación, organización y seguimiento de actividades en equipos de trabajo. El sistema permitirá centralizar la administración de proyectos y distribuir responsabilidades entre los miembros del equipo, ofreciendo herramientas visuales y colaborativas para su ejecución.
 
-### Diagrama 2.1 – Perspectiva del Producto
+### Diagrama 2.1
 <img width="1024" height="768" alt="diagrama" src="https://github.com/user-attachments/assets/f0737ea0-a725-4987-93f9-b2e94447142f" />
 
 
 ## 2.2 Funciones del Producto
-Entre las principales funciones que ofrece el sistema se encuentran:
-- Crear, editar y eliminar proyectos.
-- Registrar tareas asociadas a proyectos.
-- Asignar responsables a cada tarea.
-- Establecer fechas de inicio y vencimiento.
-- Gestionar estados de avance de las tareas.
-- Visualizar tareas en tablero Kanban.
-- Consultar tareas en vista calendario.
-- Realizar comentarios y adjuntar archivos.
-- Recibir notificaciones relacionadas con cambios en tareas o proyectos.
+<img width="1800" height="1200" alt="diagrama_clases_gestion" src="https://github.com/user-attachments/assets/fc9abe0d-620b-496d-89ea-d1d0eb6af18f" />
+
 
 ## 2.3 Clases y Características de Usuarios
 | Tipo de Usuario     | Descripción                                                                 |
