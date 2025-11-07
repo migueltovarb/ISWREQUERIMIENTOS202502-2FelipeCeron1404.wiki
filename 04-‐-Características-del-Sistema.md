@@ -1,4 +1,4 @@
-# 04 - Características del Sistema (Requisitos Funcionales)
+# 04 - Características del Sistema (Requerimientos Funcionales)
 
 ## 4.1 Gestión de Proyectos
 
