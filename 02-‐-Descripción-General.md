@@ -3,7 +3,9 @@
 ## 2.1 Perspectiva del Producto
 La **Plataforma de Gestión de Proyectos y Tareas** es una aplicación web diseñada para facilitar la planificación, organización y seguimiento de actividades en equipos de trabajo. El sistema permitirá centralizar la administración de proyectos y distribuir responsabilidades entre los miembros del equipo, ofreciendo herramientas visuales y colaborativas para su ejecución.
 
-*(Aquí se insertará el Diagrama 2.1 más adelante, cuando corresponda)*
+### Diagrama 2.1 – Perspectiva del Producto
+<img width="1024" height="768" alt="diagrama" src="https://github.com/user-attachments/assets/f0737ea0-a725-4987-93f9-b2e94447142f" />
+
 
 ## 2.2 Funciones del Producto
 Entre las principales funciones que ofrece el sistema se encuentran:
