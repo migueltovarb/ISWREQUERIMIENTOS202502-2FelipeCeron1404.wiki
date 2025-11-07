@@ -1,7 +1,7 @@
 # 01 - Introducción
 
 ## 1.1 Propósito
-El presente documento tiene como propósito describir de manera clara y detallada los requerimientos funcionales y no funcionales de la **Plataforma de Gestión de Proyectos y Tareas**. Este documento servirá como base para el análisis, diseño, implementación y validación del sistema por parte del equipo de desarrollo y las partes interesadas.
+El presente documento tiene como propósito describir de manera clara y detallada los requerimientos funcionales y no funcionales de la **Plataforma de Gestión de Proyectos y Tareas**. Este documento servirá como base para el análisis, diseño, implementación y validación del sistema.
 
 ## 1.2 Convenciones del documento
 - **HU_xxx**: Hace referencia a Historias de Usuario.
