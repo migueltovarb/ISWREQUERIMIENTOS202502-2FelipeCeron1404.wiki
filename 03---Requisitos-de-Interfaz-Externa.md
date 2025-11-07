@@ -1,5 +1,7 @@
 ## 3.1 Interfaces de usuario
-------------------------------
+<img width="1699" height="1026" alt="Captura de pantalla 2025-11-06 235545" src="https://github.com/user-attachments/assets/3641f4d5-23c6-4d64-891b-afe7d339a505" />
+ 
+
 ## 3.2 Interfaz de Hardware
 
 El sistema no requiere hardware especializado. Podrá ejecutarse en cualquier dispositivo que cuente con conexión a Internet y un navegador web actualizado.
