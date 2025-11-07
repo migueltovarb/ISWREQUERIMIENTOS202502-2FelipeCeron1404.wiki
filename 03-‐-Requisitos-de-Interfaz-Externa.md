@@ -1,4 +1,5 @@
 3.1 Interfaces de usuario
+------------------------------
 3.2 Interfaces de hardware
 | Dispositivo | Uso en el Sistema | Observaciones |
 |------------|------------------|---------------|
