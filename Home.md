@@ -36,23 +36,9 @@ Esta Wiki documenta el sistema de manera clara y organizada, para apoyar su desa
 
 ---
 
-## 🛠️ **Tecnologías (Propuestas / Pendientes)**
-
-- **Lenguaje:** Por definir  
-- **Base de Datos:** Por definir  
-- **Metodología:** Ágil (Scrum)  
-- **Plataforma Objetivo:** Web  
-
-> *Puedes actualizar esta sección cuando avances en la fase de diseño.*
-
----
 
 ## 🎯 **Objetivo de esta Wiki**
 
 Organizar y documentar todos los apartados del SRS para facilitar su revisión por parte del profesor y el equipo de desarrollo.
 
----
 
-## 📎 **Notas Finales**
-
-Esta documentación se actualizará conforme avance el proyecto y se definan nuevos requisitos o características.
