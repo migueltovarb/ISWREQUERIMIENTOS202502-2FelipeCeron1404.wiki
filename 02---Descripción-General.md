@@ -8,7 +8,7 @@ La **Plataforma de Gestión de Proyectos y Tareas** es una aplicación web dise�
 ```mermaid
 flowchart LR
     A[Usuario] --> B[Sistema]
-    B --> C[Base de Datos]
+    B --> C[Base de Datos]```
 
 
 
