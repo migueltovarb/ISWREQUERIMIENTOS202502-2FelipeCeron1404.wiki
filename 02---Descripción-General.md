@@ -21,7 +21,61 @@ flowchart LR
 
 
 ## 2.2 Funciones del Producto
-<img width="1800" height="1200" alt="diagrama_clases_gestion" src="https://github.com/user-attachments/assets/fc9abe0d-620b-496d-89ea-d1d0eb6af18f" />
+```mermaid
+flowchart TB
+    S[Plataforma de Gestión<br>de Proyectos y Tareas]
+
+    %% Categorías principales
+    S --> P[Gestión de Proyectos]
+    S --> T[Gestión de Tareas]
+    S --> U[Gestión de Usuarios y Roles]
+    S --> K[Tablero Kanban]
+    S --> N[Notificaciones]
+    S --> R[Reportes y Analítica]
+    S --> A[Auditoría]
+
+    %% Subfunciones - Gestión de Proyectos
+    P --> P1[Crear proyecto]
+    P --> P2[Editar proyecto]
+    P --> P3[Eliminar proyecto]
+    P --> P4[Visualizar progreso]
+
+    %% Subfunciones - Gestión de Tareas
+    T --> T1[Crear tarea]
+    T --> T2[Editar tarea]
+    T --> T3[Eliminar tarea]
+    T --> T4[Asignar responsable]
+    T --> T5[Definir prioridad]
+    T --> T6[Cambiar estado]
+    T --> T7[Agregar comentarios]
+
+    %% Subfunciones - Gestión de Usuarios
+    U --> U1[Crear usuarios]
+    U --> U2[Configurar roles]
+    U --> U3[Administrar permisos]
+
+    %% Subfunciones - Tablero Kanban
+    K --> K1[Ver tareas por estado]
+    K --> K2[Arrastrar y soltar tareas]
+    K --> K3[Actualizar visualmente el progreso]
+
+    %% Subfunciones - Notificaciones
+    N --> N1[Recordatorios]
+    N --> N2[Alertas de vencimiento]
+    N --> N3[Notificaciones de asignación]
+    N --> N4[Notificaciones por comentarios]
+
+    %% Subfunciones - Reportes
+    R --> R1[Reporte de tareas]
+    R --> R2[Reporte por responsable]
+    R --> R3[Progreso del proyecto]
+    R --> R4[Historial de cambios]
+
+    %% Subfunciones - Auditoría
+    A --> A1[Registro de creación]
+    A --> A2[Registro de cambios]
+    A --> A3[Registro de eliminaciones]
+```
 
 
 ## 2.3 Clases y Características de Usuarios
