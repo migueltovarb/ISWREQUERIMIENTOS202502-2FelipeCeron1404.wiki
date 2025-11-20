@@ -14,6 +14,7 @@ flowchart LR
     S --> D
 
 
+
 ## 2.2 Funciones del Producto
 <img width="1800" height="1200" alt="diagrama_clases_gestion" src="https://github.com/user-attachments/assets/fc9abe0d-620b-496d-89ea-d1d0eb6af18f" />
 
