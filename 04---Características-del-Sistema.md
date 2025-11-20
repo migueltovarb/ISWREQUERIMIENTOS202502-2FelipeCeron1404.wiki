@@ -2,9 +2,6 @@
 
 ## 4.1 Gestión de Proyectos
 
-### 4.1 Gestión de Proyectos
-
-### 4.1 Gestión de Proyectos
 
 | Código | Título            | Historia de Usuario |
 |--------|-------------------|----------------------|
