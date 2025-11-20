@@ -28,6 +28,8 @@ flowchart LR
     I --> R[Reportes y Métricas]
     I --> G[Gestión de Usuarios]
 ```
+ 
+<img width="1699" height="1026" alt="Captura de pantalla 2025-11-06 235545" src="https://github.com/user-attachments/assets/9d5c7a36-2120-4830-b6f9-0d832eed79e7" />
 
 ---
 
