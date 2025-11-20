@@ -4,11 +4,14 @@
 
 ### 4.1 Gestión de Proyectos
 
-| Código  | Título               | Historia de Usuario |
-|---------|----------------------|----------------------|
-| HU_001  | Crear Proyecto       | Como **líder de proyecto**, quiero **crear un nuevo proyecto**, para **iniciar la planificación del trabajo**. |
-| HU_002  | Editar Proyecto      | Como **líder de proyecto**, quiero **editar la información de un proyecto**, para **mantener los datos actualizados**. |
-| HU_003  | Archivar Proyecto    | Como **administrador**, quiero **cerrar o archivar un proyecto**, para **mantener organizada la plataforma**. |
+### 4.1 Gestión de Proyectos
+
+| Código | Título            | Historia de Usuario |
+|--------|-------------------|----------------------|
+| [HU_001](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2FelipeCeron1404/issues/1) | Crear Proyecto      | Como **líder de proyecto**, quiero **crear un nuevo proyecto**, para **iniciar la planificación del trabajo**. |
+| [HU_002](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2FelipeCeron1404/issues/2) | Editar Proyecto     | Como **líder de proyecto**, quiero **editar la información de un proyecto**, para **mantener los datos actualizados**. |
+| [HU_003](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2FelipeCeron1404/issues/3) | Archivar Proyecto   | Como **administrador**, quiero **cerrar o archivar un proyecto**, para **mantener organizada la plataforma**. |
+
 
 
 
