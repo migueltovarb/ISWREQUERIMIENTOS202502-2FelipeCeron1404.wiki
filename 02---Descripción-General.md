@@ -6,9 +6,16 @@ La **Plataforma de Gestión de Proyectos y Tareas** es una aplicación web dise�
 ### Diagrama 2.1
 ```mermaid
 flowchart LR
-    A[Usuario] --> B[Sistema]
-    B --> C[Base de Datos]
+    A[Administrador] <-- Gestiona usuarios<br>Configura roles --> S((Plataforma de Gestión<br>de Proyectos y Tareas))
+    B[Usuario] <-- Consulta tareas<br>Actualiza estado<br>Comenta --> S
+    S <-- Notificaciones<br>Asignaciones --> B
+    C[Sistema de Autenticación] <-- Valida credenciales<br>Tokens --> S
+    D[Base de Datos] <-- Guarda proyectos<br>Tareas<br>Usuarios --> S
+
+    S --> C
+    S --> D
 ```
+
 
 
 
