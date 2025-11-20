@@ -21,6 +21,33 @@ flowchart LR
 
 
 ## 2.2 Funciones del Producto
+El sistema ofrece las siguientes funciones principales, orientadas a gestionar proyectos y tareas de manera eficiente:
+
+---
+
+### **Gestión de proyectos:**  
+Crear, editar, visualizar y eliminar proyectos, incluyendo información como título, descripción, fecha de creación, responsables y estado general del proyecto. Permite supervisar el avance global y coordinar las actividades principales.
+
+### **Gestión de tareas:**  
+Administración completa de las tareas asociadas a cada proyecto: creación, edición, eliminación, asignación de responsables, definición de prioridades, establecimiento de fechas límite, cambio de estados y registro de comentarios internos. Facilita el seguimiento detallado de cada actividad.
+
+### **Panel de visualización (Tablero Kanban):**  
+Ofrece una vista organizada de las tareas distribuidas por estados (pendiente, en progreso, completada). Los usuarios pueden actualizar visualmente el progreso mediante acciones de arrastrar y soltar.
+
+### **Gestión de usuarios y roles:**  
+Administración de perfiles del sistema, permitiendo la creación de usuarios, configuración de roles y asignación de permisos específicos. Controla el acceso a funcionalidades clave del sistema.
+
+### **Comunicación y notificaciones:**  
+Envía recordatorios, alertas de vencimiento, avisos de asignación de tareas y notificaciones por cambios importantes. Mantiene coordinados a los integrantes del proyecto.
+
+### **Reportes y analítica:**  
+Generación de reportes sobre el estado del proyecto, tareas por prioridad, carga de trabajo por usuario, porcentaje de avance y cambios recientes. Permite evaluar el desempeño y tomar decisiones informadas.
+
+### **Auditoría básica:**  
+Registro de las acciones relevantes del sistema, como creación, modificación o eliminación de tareas y proyectos, así como cambios en usuarios o roles. Aporta trazabilidad y seguridad.
+
+---
+
 ```mermaid
 flowchart TB
     S[Plataforma de Gestión<br>de Proyectos y Tareas]
