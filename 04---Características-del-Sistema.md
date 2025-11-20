@@ -36,11 +36,13 @@
 
 ## 4.4 Visualización y Seguimiento
 
-| Código | Historia de Usuario | Resultado Esperado |
-|--------|---------------------|-------------------|
-| [HU_011](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2FelipeCeron1404/issues/11) | Como **usuario**, quiero **visualizar tareas en tablero Kanban**, para **organizar el flujo de trabajo**. | Las tareas se muestran por columnas según estado. |
-| [HU_012](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2FelipeCeron1404/issues/12) | Como **usuario**, quiero **visualizar tareas en calendario**, para **planificar entregas**. | El sistema muestra calendario mensual/semanal. |
-| [HU_013](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2FelipeCeron1404/issues/13) | Como **gerente**, quiero **generar reportes de progreso**, para **evaluar desempeño**. | Se generan reportes descargables por proyecto. |
+
+| Código | Título                   | Historia de Usuario |
+|--------|---------------------------|----------------------|
+| [HU_011](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2FelipeCeron1404/issues/11) | Visualizar en Tablero     | Como **usuario**, quiero **visualizar tareas en tablero Kanban**, para **organizar el flujo de trabajo**. |
+| [HU_012](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2FelipeCeron1404/issues/12) | Visualizar en Calendario  | Como **usuario**, quiero **visualizar tareas en calendario**, para **planificar entregas**. |
+| [HU_013](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2FelipeCeron1404/issues/13) | Generar Reportes          | Como **gerente**, quiero **generar reportes de progreso**, para **evaluar el desempeño**. |
+
 
 
 ## 4.5 Mapa de Trazabilidad HU ↔ RF
