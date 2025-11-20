@@ -4,11 +4,12 @@
 La **Plataforma de Gestión de Proyectos y Tareas** es una aplicación web diseñada para facilitar la planificación, organización y seguimiento de actividades en equipos de trabajo. El sistema permitirá centralizar la administración de proyectos y distribuir responsabilidades entre los miembros del equipo, ofreciendo herramientas visuales y colaborativas para su ejecución.
 
 ### Diagrama 2.1
-````markdown
 ```mermaid
 flowchart LR
     A[Usuario] --> B[Sistema]
-    B --> C[Base de Datos]´´´
+    B --> C[Base de Datos]
+```
+
 
 
 
