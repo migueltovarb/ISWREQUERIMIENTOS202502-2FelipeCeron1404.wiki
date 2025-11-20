@@ -14,12 +14,13 @@
 
 ## 4.2 Gestión de Tareas
 
-| Código | Historia de Usuario | Resultado Esperado |
-|--------|---------------------|-------------------|
-| [HU_004](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2FelipeCeron1404/issues/4) | Como **usuario**, quiero **crear tareas dentro de un proyecto**, para **organizar actividades**. | Se registra una tarea con título y descripción. |
-| [HU_005](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2FelipeCeron1404/issues/5) | Como **líder de proyecto**, quiero **asignar responsables a tareas**, para **definir quién las realiza**. | El sistema permite seleccionar un usuario asignado. |
-| [HU_006](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2FelipeCeron1404/issues/6) | Como **usuario**, quiero **definir fechas de inicio y entrega**, para **controlar tiempos**. | Las tareas muestran fechas y se incluyen en calendario. |
-| [HU_007](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2FelipeCeron1404/issues/7) | Como **usuario**, quiero **actualizar el estado de una tarea**, para **mostrar el avance**. | Los estados cambian entre Pendiente / En progreso / Finalizada. |
+
+| Código | Título                    | Historia de Usuario |
+|--------|----------------------------|----------------------|
+| [HU_004](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2FelipeCeron1404/issues/4) | Crear Tarea              | Como **usuario**, quiero **crear tareas dentro de un proyecto**, para **organizar actividades**. |
+| [HU_005](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2FelipeCeron1404/issues/5) | Asignar Responsable      | Como **líder de proyecto**, quiero **asignar responsables a tareas**, para **definir quién las realiza**. |
+| [HU_006](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2FelipeCeron1404/issues/6) | Definir Fechas de Tarea  | Como **usuario**, quiero **definir fechas de inicio y entrega**, para **controlar tiempos**. |
+| [HU_007](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2FelipeCeron1404/issues/7) | Actualizar Estado        | Como **usuario**, quiero **actualizar el estado de una tarea**, para **mostrar el avance**. |
 
 
 ## 4.3 Colaboración y Comunicación
