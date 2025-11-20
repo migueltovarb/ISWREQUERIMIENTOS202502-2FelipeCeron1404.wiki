@@ -114,8 +114,6 @@ flowchart TB
 
 ## 2.4 Entorno Operativo
 
-## 2.4 Entorno operativo
-
 El sistema funciona como una aplicación web diseñada para ofrecer acceso multiplataforma y compatibilidad con diferentes dispositivos. Para su correcto funcionamiento se requiere lo siguiente:
 
 - **Navegadores modernos:** Chrome, Edge, Firefox u otros compatibles con los estándares web actuales.
@@ -127,7 +125,6 @@ El sistema funciona como una aplicación web diseñada para ofrecer acceso multi
 - **Base de datos:** motor compatible para almacenamiento de proyectos, tareas, usuarios, roles y registros de auditoría.
 
 Este entorno operativo permite que la plataforma funcione de manera óptima, garantizando accesibilidad, rendimiento y estabilidad para los usuarios.
-
 
 
 ## 2.5 Restricciones de Diseño
