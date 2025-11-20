@@ -114,17 +114,20 @@ flowchart TB
 
 ## 2.4 Entorno Operativo
 
-El sistema será ejecutado en entornos web y dispositivos móviles, por lo tanto, requiere compatibilidad con navegadores comunes y sistemas operativos actuales.
+## 2.4 Entorno operativo
 
-| Componente / Entorno | Detalles | Observaciones |
-|----------------------|---------|---------------|
-| **Sistema Operativo (Servidor)** | Linux (Ubuntu Server 20.04 o superior) | Recomendado por estabilidad y soporte para despliegues web. |
-| **Sistema Operativo (Cliente / Usuarios)** | Windows 10/11, macOS, Android, iOS | Acceso mediante navegador web, no requiere instalación local. |
-| **Navegadores Compatibles** | Google Chrome, Mozilla Firefox, Microsoft Edge, Safari | Se garantiza funcionamiento óptimo en versiones actualizadas. |
-| **Base de Datos** | PostgreSQL o MySQL | Permite manejo eficiente de múltiples proyectos y tareas. |
-| **Lenguajes y Frameworks** | Python + Django (Backend), HTML/CSS/JavaScript (Frontend) | Arquitectura web MVC modular y escalable. |
-| **Conectividad** | Requiere conexión a Internet | Para sincronización de datos en tiempo real entre usuarios. |
-| **Dispositivos Soportados** | Computadores de escritorio, portátiles y dispositivos móviles | Interfaz adaptable (diseño responsivo). |
+El sistema funciona como una aplicación web diseñada para ofrecer acceso multiplataforma y compatibilidad con diferentes dispositivos. Para su correcto funcionamiento se requiere lo siguiente:
+
+- **Navegadores modernos:** Chrome, Edge, Firefox u otros compatibles con los estándares web actuales.
+- **Dispositivos compatibles:** computadores de escritorio, laptops, tablets y teléfonos móviles.
+- **Sistemas operativos:** Windows, Linux, macOS, Android y iOS.
+- **Conexión a internet estable:** necesaria para sincronizar tareas, actualizar proyectos y recibir notificaciones.
+- **Soporte para interacción dinámica:** el navegador debe permitir ejecución de JavaScript, renderizado de interfaces interactivas y actualización en tiempo real del tablero Kanban.
+- **Servidor backend:** ambiente capaz de procesar autenticación, manejo de sesiones y operaciones CRUD de proyectos, tareas y usuarios.
+- **Base de datos:** motor compatible para almacenamiento de proyectos, tareas, usuarios, roles y registros de auditoría.
+
+Este entorno operativo permite que la plataforma funcione de manera óptima, garantizando accesibilidad, rendimiento y estabilidad para los usuarios.
+
 
 
 ## 2.5 Restricciones de Diseño
