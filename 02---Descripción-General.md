@@ -4,7 +4,14 @@
 La **Plataforma de Gestión de Proyectos y Tareas** es una aplicación web diseñada para facilitar la planificación, organización y seguimiento de actividades en equipos de trabajo. El sistema permitirá centralizar la administración de proyectos y distribuir responsabilidades entre los miembros del equipo, ofreciendo herramientas visuales y colaborativas para su ejecución.
 
 ### Diagrama 2.1
-<img width="1024" height="768" alt="diagrama" src="https://github.com/user-attachments/assets/f0737ea0-a725-4987-93f9-b2e94447142f" />
+flowchart LR
+    A[Administrador] <-- Gestiona usuarios<br>Configura roles --> S((Plataforma de Gestión<br>de Proyectos y Tareas))
+    B[Usuario] <-- Consulta tareas<br>Actualiza estado<br>Comenta --> S
+    S <-- Notificaciones<br>Asignaciones --> B
+    C[Sistema de Autenticación] <-- Valida credenciales<br>Tokens --> S
+    S --> C
+    D[Base de Datos] <-- Guarda proyectos<br>Tareas<br>Usuarios --> S
+    S --> D
 
 
 ## 2.2 Funciones del Producto
