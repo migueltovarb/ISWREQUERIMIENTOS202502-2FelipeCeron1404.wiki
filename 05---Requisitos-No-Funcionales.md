@@ -1,5 +1,7 @@
 # 5. Requerimientos No Funcionales
 
+Los requerimientos no funcionales establecen condiciones técnicas y operativas necesarias para garantizar la calidad, estabilidad y correcto funcionamiento de la plataforma de gestión de proyectos y tareas.
+
 ---
 
 ## 5.1 Requerimientos No Funcionales (RNF)
@@ -8,186 +10,183 @@
 
 ### 5.1.1 Seguridad
 
-**RNF_001 – Seguridad:**  
-El sistema debe requerir autenticación segura de usuarios mediante credenciales cifradas para acceder a las funcionalidades internas de la plataforma.
+**RNF_001 – Seguridad del acceso:**  
+El sistema debe proteger la información mediante autenticación obligatoria, manejo cifrado de credenciales y control de sesiones activas.
 
 | Identificación | Categoría | Versión |
 |---------------|-----------|---------|
 | EC001         | Seguridad | 1.0     |
 
-| Fuente                     | Estímulo                                      | Artefacto                    | Ambiente          |
-|---------------------------|------------------------------------------------|------------------------------|-------------------|
-| Administrador del sistema | Solicitud de acceso seguro y protección de datos | Plataforma de autenticación | Operación normal  |
+| Fuente                     | Estímulo                                   | Artefacto                  | Ambiente          |
+|---------------------------|----------------------------------------------|-----------------------------|-------------------|
+| Administrador del sistema | Solicitud de protección de datos y acceso seguro | Módulo de autenticación     | Operación normal  |
 
 ---
 
 ### 5.1.2 Usabilidad
 
 **RNF_002 – Usabilidad:**  
-La plataforma debe ser intuitiva, clara y fácil de usar sin capacitación técnica previa.
+La interfaz debe ser intuitiva, consistente, con elementos claros y diseño responsivo, permitiendo que cualquier usuario interactúe sin entrenamiento previo.
 
-| Identificación | Categoría               | Versión |
-|---------------|---------------------------|---------|
-| EC002         | Usabilidad del sistema    | 1.0     |
+| Identificación | Categoría     | Versión |
+|---------------|----------------|---------|
+| EC002         | Usabilidad     | 1.0     |
 
-| Fuente        | Estímulo                              | Artefacto           | Ambiente         |
-|---------------|-----------------------------------------|---------------------|------------------|
-| Usuario final | Necesidad de uso eficiente y sin errores | Interfaz del sistema | Operación normal |
+| Fuente        | Estímulo                          | Artefacto              | Ambiente         |
+|---------------|-----------------------------------|------------------------|------------------|
+| Usuario final | Uso eficiente y sin errores       | Interfaz web responsiva | Operación normal |
 
 ---
 
 ### 5.1.3 Disponibilidad
 
 **RNF_003 – Disponibilidad:**  
-El sistema debe garantizar una disponibilidad mínima del **99%** durante los días hábiles.
+El sistema debe mantenerse disponible al menos el **99 % del tiempo** durante la jornada de uso estándar, asegurando acceso continuo a usuarios y equipos de trabajo.
 
-| Identificación | Categoría                | Versión |
-|---------------|---------------------------|---------|
-| EC003         | Disponibilidad del sistema | 1.0     |
+| Identificación | Categoría       | Versión |
+|---------------|------------------|---------|
+| EC003         | Disponibilidad   | 1.0     |
 
-| Fuente                     | Estímulo                               | Artefacto             | Ambiente          |
-|---------------------------|------------------------------------------|------------------------|-------------------|
-| Administrador del sistema | Necesidad de acceso constante de usuarios | Plataforma del sistema | Operación normal  |
+| Fuente        | Estímulo               | Artefacto             | Ambiente          |
+|---------------|-------------------------|------------------------|-------------------|
+| Administrador | Necesidad de continuidad operativa | Plataforma del sistema | Operación normal  |
 
 ---
 
 ### 5.1.4 Compatibilidad
 
 **RNF_004 – Compatibilidad:**  
-El sistema debe funcionar correctamente en navegadores modernos (Chrome, Firefox, Edge, Safari).
+La plataforma debe ser compatible con navegadores modernos (Chrome, Firefox, Edge, Safari) y adaptarse a diferentes resoluciones de pantalla.
 
-| Identificación | Categoría                  | Versión |
-|---------------|-----------------------------|---------|
-| EC004         | Compatibilidad del sistema  | 1.0     |
+| Identificación | Categoría       | Versión |
+|---------------|------------------|---------|
+| EC004         | Compatibilidad   | 1.0     |
 
-| Fuente                     | Estímulo                   | Artefacto         | Ambiente         |
-|---------------------------|-----------------------------|-------------------|------------------|
-| Administrador del sistema | Garantizar acceso continuo | Sistema principal | Operación normal |
+| Fuente        | Estímulo                  | Artefacto       | Ambiente         |
+|---------------|----------------------------|------------------|------------------|
+| Administrador | Acceso desde diversos equipos | Interfaz web    | Operación normal |
 
 ---
 
 ### 5.1.5 Rendimiento
 
-**RNF_005 – Rendimiento:**  
-El sistema debe responder a las acciones del usuario en un máximo de **2 segundos**.
+**RNF_005 – Tiempo de respuesta:**  
+Las operaciones críticas (crear tarea, actualizar estado, asignar usuario) deben ejecutarse en un máximo de **2 segundos**, garantizando fluidez durante el trabajo en equipo.
 
-| Identificación | Categoría                | Versión |
-|---------------|---------------------------|---------|
-| EC005         | Rendimiento del sistema   | 1.0     |
+| Identificación | Categoría     | Versión |
+|---------------|----------------|---------|
+| EC005         | Rendimiento    | 1.0     |
 
-| Fuente        | Estímulo                           | Artefacto             | Ambiente         |
-|---------------|-------------------------------------|------------------------|------------------|
-| Usuario final | Necesidad de interacción fluida     | Plataforma del sistema | Operación normal |
+| Fuente        | Estímulo                    | Artefacto             | Ambiente         |
+|---------------|------------------------------|------------------------|------------------|
+| Usuario final | Necesidad de interacción rápida | Sistema principal      | Operación normal |
 
 ---
 
-### 5.1.6 Rendimiento (Interacción ágil)
+### 5.1.6 Interacción Ágil
 
-**RNF_006 – Interacción ágil:**  
-El sistema debe permitir una navegación fluida sin retrasos perceptibles.
+**RNF_006 – Navegación fluida:**  
+La navegación entre módulos debe mantenerse ágil, minimizando tiempos de carga y evitando bloqueos perceptibles por parte del usuario.
 
-| Identificación | Categoría                | Versión |
-|---------------|---------------------------|---------|
-| EC006         | Rendimiento del sistema   | 1.0     |
+| Identificación | Categoría     | Versión |
+|---------------|----------------|---------|
+| EC006         | Rendimiento    | 1.0     |
 
-| Fuente        | Estímulo                      | Artefacto           | Ambiente         |
-|---------------|-------------------------------|----------------------|------------------|
-| Usuario final | Interacción ágil y sin demora | Interfaz del sistema | Operación normal |
+| Fuente        | Estímulo                | Artefacto           | Ambiente         |
+|---------------|--------------------------|----------------------|------------------|
+| Usuario final | Interacción continua     | Interfaz del sistema | Operación normal |
 
 ---
 
 ### 5.1.7 Escalabilidad
 
 **RNF_007 – Escalabilidad:**  
-El sistema debe permitir aumentar la cantidad de proyectos, tareas y usuarios sin afectar el rendimiento.
+La plataforma debe soportar el crecimiento progresivo de usuarios, proyectos y tareas, manteniendo estabilidad sin degradación del rendimiento.
 
-| Identificación | Categoría                  | Versión |
-|---------------|-----------------------------|---------|
-| EC007         | Escalabilidad del sistema   | 1.0     |
+| Identificación | Categoría      | Versión |
+|---------------|-----------------|---------|
+| EC007         | Escalabilidad   | 1.0     |
 
-| Fuente                     | Estímulo                                       | Artefacto             | Ambiente          |
-|---------------------------|--------------------------------------------------|------------------------|-------------------|
-| Administrador del sistema | Incremento de usuarios y operaciones del sistema | Plataforma del sistema | Operación normal  |
+| Fuente        | Estímulo                              | Artefacto             | Ambiente         |
+|---------------|---------------------------------------|------------------------|------------------|
+| Administrador | Incremento de volumen de información  | Plataforma del sistema | Operación normal |
 
 ---
 
 ### 5.1.8 Portabilidad
 
 **RNF_008 – Portabilidad:**  
-El sistema debe ser accesible desde dispositivos móviles, tablets y computadores.
+El sistema debe ser accesible desde navegadores de dispositivos móviles y tablets sin requerir instalación adicional.
 
-| Identificación | Categoría                | Versión |
-|---------------|---------------------------|---------|
-| EC008         | Portabilidad del sistema  | 1.0     |
+| Identificación | Categoría      | Versión |
+|---------------|-----------------|---------|
+| EC008         | Portabilidad    | 1.0     |
 
-| Fuente        | Estímulo                                         | Artefacto           | Ambiente           |
-|---------------|---------------------------------------------------|----------------------|--------------------|
-| Usuario final | Necesidad de acceder desde distintos dispositivos | Interfaz del sistema | Navegadores y móvil |
+| Fuente        | Estímulo                                     | Artefacto           | Ambiente           |
+|---------------|------------------------------------------------|----------------------|--------------------|
+| Usuario final | Acceso desde dispositivos móviles             | Interfaz web        | Navegadores móviles |
 
 ---
 
 ## 5.2 Objetivos de Negocio
 
-Los objetivos de negocio definen los beneficios esperados con la implementación del sistema de Gestión de Proyectos y Tareas.
+Los objetivos de negocio representan los beneficios esperados tras implementar un sistema centralizado de gestión de proyectos y tareas.
 
-| Descripción del Objetivo | Tiempo de Cumplimiento | Mejora Esperada al Negocio |
-|--------------------------|-------------------------|-----------------------------|
-| Optimizar la planificación y organización de proyectos. | 2 meses | Aumento de productividad y mejor control operativo. |
-| Centralizar tareas, responsables y estados en un solo sistema. | 1 mes | Información ordenada y accesible para decisiones. |
-| Facilitar el seguimiento del progreso mediante tableros Kanban. | 1.5 meses | Mayor visibilidad del estado real de los proyectos. |
-| Disminuir uso de herramientas manuales como Excel o WhatsApp. | 1 mes | Reducción de errores y pérdida de información. |
-| Implementar seguimiento de fechas de entrega y recordatorios. | 2 meses | Cumplimiento oportuno de plazos. |
-| Mejorar comunicación mediante comentarios en tareas. | 1.5 meses | Mayor coordinación en el equipo. |
-| Generar reportes de avance automáticos. | 2 meses | Mejor análisis y control gerencial. |
-| Mejorar la experiencia del usuario con una interfaz clara. | Continuo | Mayor satisfacción del equipo. |
+| Objetivo | Tiempo estimado | Beneficio esperado |
+|----------|------------------|--------------------|
+| Mejorar la organización de proyectos y tareas | 1 mes | Flujo de trabajo más ordenado |
+| Centralizar información operativa en un solo sistema | 1 mes | Menor dispersión de datos y errores |
+| Optimizar la comunicación entre miembros del equipo | 1.5 meses | Coordinación más efectiva |
+| Facilitar el seguimiento del avance de proyectos | 2 meses | Mayor control y visibilidad del progreso |
+| Reducir tiempos en asignación y actualización de tareas | Continuo | Incremento de productividad interna |
 
 ---
 
 ## 5.3 Restricciones de Negocio
 
 ### Restricción 1
-| Descripción | Usuario que la expresa | Justificación |
-|-------------|------------------------|---------------|
-| El sistema debe estar operativo en menos de 3 meses. | Cliente | Se debe cumplir con el cronograma de entregas. |
+| Descripción | Usuario | Justificación |
+|-------------|---------|---------------|
+| El sistema debe estar implementado en un máximo de 2 meses. | Cliente | Cumplimiento del cronograma del proyecto. |
 
 ### Restricción 2
 | Descripción | Usuario | Justificación |
 |-------------|---------|---------------|
-| El sistema solo podrá actualizarse en horarios diurnos. | Administrador | Evitar interrupciones durante el trabajo del equipo. |
+| Las actualizaciones deben realizarse fuera del horario laboral. | Administrador | Garantizar continuidad operativa. |
 
 ### Restricción 3
 | Descripción | Usuario | Justificación |
 |-------------|---------|---------------|
-| No se permitirá más de 200 tareas por proyecto. | Cliente | Mantener estabilidad del sistema. |
+| Cada proyecto podrá manejar hasta 150 tareas simultáneas. | Cliente | Evitar sobrecarga en fases iniciales. |
 
 ### Restricción 4
 | Descripción | Usuario | Justificación |
 |-------------|---------|---------------|
-| Ningún proyecto puede superar 2 años de duración. | Cliente | Ajustarse a tiempos institucionales. |
+| Ningún usuario podrá gestionar tareas si no pertenece al proyecto. | Cliente | Seguridad en el acceso a la información. |
 
 ### Restricción 5
 | Descripción | Usuario | Justificación |
 |-------------|---------|---------------|
-| Solo usuarios autenticados pueden asignar tareas. | Administración | Seguridad y control interno. |
+| Solo usuarios autenticados pueden comentar o adjuntar archivos. | Administración | Control de identidad y trazabilidad. |
 
 ---
 
 ## 5.4 Modelo de Datos del Sistema
 
-### Entidades principales y sus atributos
+Entidades principales requeridas por la plataforma:
 
-### 1. Proyecto
+### **Proyecto**
 - id_proyecto  
 - nombre  
 - descripcion  
-- fecha_creacion  
-- fecha_entrega  
+- fecha_inicio  
+- fecha_fin  
 - estado  
 - lider_id  
 
-### 2. Tarea
+### **Tarea**
 - id_tarea  
-- id_proyecto  
+- proyecto_id  
 - titulo  
 - descripcion  
 - fecha_inicio  
@@ -195,109 +194,67 @@ Los objetivos de negocio definen los beneficios esperados con la implementación
 - responsable_id  
 - estado  
 
-### 3. Usuario
+### **Usuario**
 - id_usuario  
 - nombre  
 - correo  
-- rol (administrador, líder, colaborador)  
+- rol  
 - estado  
 
-### 4. Comentario
+### **Comentario**
 - id_comentario  
-- id_tarea  
+- tarea_id  
+- usuario_id  
+- contenido  
+- fecha  
+
+### **Notificación**
+- id_notificacion  
 - usuario_id  
 - mensaje  
 - fecha  
-
-### 5. Reporte
-- id_reporte  
-- id_proyecto  
-- tipo  
-- fecha_generacion  
+- estado  
 
 ---
 
 ## 5.5 Escenarios de Calidad
 
-### Escenario de Seguridad (RNF_001)
-**Estímulo:** Un usuario intenta iniciar sesión.  
-**Fuente:** Usuario registrado.  
-**Ambiente:** Operación normal.  
-**Respuesta del Sistema:**  
-- Validar credenciales con cifrado seguro.  
-- Bloquear intentos repetidos.  
-- Permitir acceso solo si la autenticación es válida.  
-
-**Medición:**  
-- Validación en máximo 2 segundos.  
-- Bloqueo tras 5 intentos fallidos.
+### **Escenario de Seguridad (RNF_001)**
+**Estímulo:** Solicitud de autenticación.  
+**Respuesta del sistema:** Validación segura de credenciales y bloqueo tras múltiples intentos fallidos.  
+**Medición:** Tiempo de validación ≤ 2 segundos.
 
 ---
 
-### Escenario de Usabilidad (RNF_002)
-**Estímulo:** El usuario navega en la plataforma para crear un proyecto.  
-**Fuente:** Usuario final.  
-**Ambiente:** Operación normal.  
-**Respuesta:**  
-- Formularios claros y organizados.  
-- Retroalimentación inmediata si algo falta.  
-- No requerir capacitación previa.  
-
-**Medición:**  
-- Completar creación del proyecto en menos de 2 minutos.
+### **Escenario de Usabilidad (RNF_002)**
+**Estímulo:** Usuario intenta crear una tarea por primera vez.  
+**Respuesta:** Formularios claros, mensajes de guía y retroalimentación inmediata.  
+**Medición:** Creación de tarea ≤ 45 segundos sin errores.
 
 ---
 
-### Escenario de Disponibilidad (RNF_003)
-**Estímulo:** Muchos usuarios acceden simultáneamente.  
-**Ambiente:** Alta demanda.  
-**Respuesta del Sistema:**  
-- Mantener servicio sin caídas.  
-- Evitar errores en carga de datos.  
-
-**Medición:**  
-- Disponibilidad ≥ 99%.
+### **Escenario de Disponibilidad (RNF_003)**
+**Estímulo:** Acceso simultáneo de múltiples usuarios.  
+**Respuesta:** Mantener la operación sin interrupciones.  
+**Medición:** Disponibilidad ≥ 99 % durante jornada laboral.
 
 ---
 
-### Escenario de Compatibilidad (RNF_004)
-**Estímulo:** El usuario accede desde diferentes dispositivos.  
-**Respuesta:**  
-- Adaptar interfaz a varias resoluciones.  
-- Mantener todas las funciones disponibles.  
-
-**Medición:**  
-- Renderizar correctamente en al menos 3 resoluciones.
+### **Escenario de Rendimiento (RNF_005 / RNF_006)**
+**Estímulo:** Actualizar estado de una tarea o mover tarjeta en Kanban.  
+**Respuesta:** Cambios reflejados en tiempo real.  
+**Medición:** Tiempo de respuesta < 2 segundos.
 
 ---
 
-### Escenario de Rendimiento (RNF_005 / RNF_006)
-**Estímulo:** El usuario crea una tarea o cambia un estado.  
-**Respuesta:**  
-- Procesar sin retrasos visibles.  
-- Garantizar navegación fluida.  
-
-**Medición:**  
-- Tiempo de respuesta ≤ 2 segundos.
+### **Escenario de Escalabilidad (RNF_007)**
+**Estímulo:** Incremento de proyectos y carga de usuarios.  
+**Respuesta:** Mantener rendimiento estable sin reconfiguración mayor.  
+**Medición:** Capacidad de duplicar carga sin degradación perceptible.
 
 ---
 
-### Escenario de Escalabilidad (RNF_007)
-**Estímulo:** Aumentan los proyectos y usuarios.  
-**Respuesta:**  
-- Mantener rendimiento estable.  
-- Adaptarse sin afectar experiencia del usuario.  
-
-**Medición:**  
-- Soportar el doble de usuarios sin disminuir la velocidad.
-
----
-
-### Escenario de Portabilidad (RNF_008)
-**Estímulo:** Acceso mediante navegador móvil.  
-**Respuesta:**  
-- Compatibilidad total.  
-- No requerir app nativa.  
-
-**Medición:**  
-- Carga completa en menos de 3 segundos en 4G.
+### **Escenario de Portabilidad (RNF_008)**
+**Estímulo:** Acceso desde un dispositivo móvil.  
+**Respuesta:** Interfaz adaptada y funcional.  
+**Medición:** Carga completa en móvil ≤ 3 segundos.
