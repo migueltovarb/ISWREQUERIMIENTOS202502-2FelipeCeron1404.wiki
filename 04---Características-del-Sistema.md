@@ -25,11 +25,13 @@
 
 ## 4.3 Colaboración y Comunicación
 
-| Código | Historia de Usuario | Resultado Esperado |
-|--------|---------------------|-------------------|
-| [HU_008](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2FelipeCeron1404/issues/8) | Como **usuario**, quiero **comentar dentro de una tarea**, para **comunicar avances**. | Las tareas permiten hilo de comentarios. |
-| [HU_009](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2FelipeCeron1404/issues/9) | Como **usuario**, quiero **adjuntar archivos**, para **compartir información relevante**. | Se permite subir imágenes, documentos o capturas. |
-| [HU_010](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2FelipeCeron1404/issues/10) | Como **usuario**, quiero **recibir notificaciones**, para **estar informado de cambios**. | Se envían alertas cuando una tarea asignada cambia de estado. |
+
+| Código | Título                 | Historia de Usuario |
+|--------|--------------------------|----------------------|
+| [HU_008](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2FelipeCeron1404/issues/8) | Comentar Tareas        | Como **usuario**, quiero **comentar dentro de una tarea**, para **comunicar avances**. |
+| [HU_009](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2FelipeCeron1404/issues/9) | Adjuntar Archivos      | Como **usuario**, quiero **adjuntar archivos**, para **compartir información relevante**. |
+| [HU_010](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2FelipeCeron1404/issues/10) | Recibir Notificaciones | Como **usuario**, quiero **recibir notificaciones**, para **estar informado de cambios**. |
+
 
 
 ## 4.4 Visualización y Seguimiento
