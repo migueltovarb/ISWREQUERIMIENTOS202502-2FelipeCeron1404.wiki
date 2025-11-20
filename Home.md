@@ -32,7 +32,7 @@ Esta Wiki documenta el sistema de manera clara y organizada, para apoyar su desa
 ## 🧑‍💻 **Equipo de Trabajo**
 
 - **Felipe Alejandro Cerón Cifuentes** – Desarrollador / Documentador  
-- *(Agrega otros nombres si trabajas en grupo)*
+
 
 ---
 
