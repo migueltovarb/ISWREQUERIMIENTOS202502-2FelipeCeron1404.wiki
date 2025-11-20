@@ -76,31 +76,3 @@ La plataforma utilizará protocolos modernos para asegurar una comunicación est
 
 Estos canales aseguran que los usuarios reciban información precisa y oportuna.
 
----
-
-## 3.5 Style Tile (Estilo visual de la plataforma)
-
-### **Paleta de colores:**
-- **Primario:** #2563EB (Azul funcional)  
-- **Secundario:** #1E293B (Gris oscuro profesional)  
-- **Acento:** #22C55E (Verde de acción / confirmación)  
-- **Fondo claro:** #F8FAFC  
-- **Texto principal:** #0F172A  
-
-### **Tipografías:**
-- **Titulares:** *Poppins Bold*  
-- **Texto general:** *Inter Regular*
-
-### **Botones:**
-- Botón principal: verde (#22C55E), bordes redondeados.  
-- Botón secundario: gris (#CBD5E1).  
-
-### **Componentes UI:**
-- Tarjetas con esquinas redondeadas y sombra suave.  
-- Layout en columnas limpias estilo Trello / Asana.  
-- Iconografía simple estilo HeroIcons o Material Icons.
-
-### **Estilo general:**
-- Minimalista, claro, enfocado en productividad.  
-- Enfatiza estados de tareas mediante color.  
-- Interacciones suaves (hover, focus) para mejorar usabilidad.
